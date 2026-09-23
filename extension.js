@@ -1,6 +1,5 @@
 /**
  * @name Symbol Complete
- * @author Steven O'Riley
  * @desc Automatically replaces patterns at the cursor with specified symbols
  */
 const vscode = require('vscode');
